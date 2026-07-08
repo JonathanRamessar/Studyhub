@@ -1,0 +1,11 @@
+{
+  "courses": [
+    {
+      "id": "bio1300",
+      "name": "BIO1300 — The Human Animal",
+      "exams": [
+        { "id": "final", "name": "Cumulative Final", "data": "data/bio1300__final.json", "store": "bio1300_final_v1", "examDate": "" }
+      ]
+    }
+  ]
+}
