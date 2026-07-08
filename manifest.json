@@ -1,6 +1,13 @@
 {
   "courses": [
     {
+      "id": "scs2160",
+      "name": "SCS2160 — Social Sciences & Changing Societies",
+      "exams": [
+        { "id": "final", "name": "Final Exam (Feb 11–Apr 8)", "data": "data/scs2160__final.json", "store": "study_scs2160_final_v1", "examDate": "" }
+      ]
+    },
+    {
       "id": "bio1300",
       "name": "BIO1300 — The Human Animal",
       "exams": [
